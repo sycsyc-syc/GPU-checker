@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>GPU Health Report</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;background:#0b1020;color:#e5e7eb;margin:0;padding:32px}.card{background:#111827;border:1px solid #334155;border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 18px 45px #0005}.score{font-size:58px;font-weight:800;color:#67e8f9}.pill{display:inline-block;padding:6px 12px;border-radius:999px;background:#1f2937;color:#fde68a}table{width:100%;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid #334155;text-align:left}.pass{color:#86efac}.warn{color:#fde047}.fail{color:#fca5a5}h1,h2{margin:0 0 12px}.muted{color:#94a3b8}</style></head>
+<body><h1>GPU Health Check Pro</h1><div class="muted">KC-20260122OKKU · 2026-07-17 17:15:05 +08:00</div>
+<div class="card"><div class="score">61/100</div><span class="pill">C / Attention</span> <span class="pill">Risk: HIGH</span></div>
+<div class="card"><h2>GPU Telemetry</h2><table><tr><th>#</th><th>Name</th><th>Temp</th><th>Util</th><th>VRAM</th><th>Power</th></tr><tr><td colspan="6">No NVIDIA telemetry available.</td></tr></table></div>
+<div class="card"><h2>Findings</h2><table><tr><th>Status</th><th>Category</th><th>Message</th><th>Recommendation</th></tr><tr><td class='fail'>FAIL</td><td>Inventory</td><td>未检测到显卡控制器。</td><td>检查设备管理器、驱动安装和 BIOS/虚拟化透传配置。</td></tr>
+<tr><td class='warn'>WARN</td><td>Telemetry</td><td>未获得 nvidia-smi 遥测，无法展示温度/功耗/显存细节。</td><td>如使用 NVIDIA GPU，请确认驱动和 nvidia-smi 可用；非 NVIDIA 可忽略。</td></tr>
+<tr><td class='warn'>WARN</td><td>Network</td><td>网络探测失败：8.8.8.8, 1.1.1.1。</td><td>检查 DNS、代理、防火墙或外网访问策略。</td></tr></table></div>
+<div class="card"><h2>Host</h2><p>Unknown · Uptime h · CPU Load 0% · Memory %</p></div>
+</body></html>

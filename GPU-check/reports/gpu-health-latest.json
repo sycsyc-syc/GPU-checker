@@ -1,0 +1,127 @@
+﻿{
+    "SchemaVersion":  "2.0",
+    "Tool":  "GPU Health Check Pro",
+    "Version":  "2.0.0",
+    "NvidiaSmiPath":  null,
+    "Host":  {
+                 "ComputerName":  "KC-20260122OKKU",
+                 "UserName":  "KC",
+                 "Timestamp":  "2026-07-17 17:15:05 +08:00",
+                 "OS":  "Unknown",
+                 "UptimeHours":  null,
+                 "CPU":  "Unknown",
+                 "CpuLoadPct":  0,
+                 "MemoryTotalGb":  null,
+                 "MemoryUsedPct":  null,
+                 "Disks":  [
+
+                           ]
+             },
+    "GpuInventory":  [
+
+                     ],
+    "GpuTelemetry":  [
+
+                     ],
+    "GpuProcesses":  [
+
+                     ],
+    "Network":  [
+                    {
+                        "Target":  "8.8.8.8",
+                        "Reachable":  false,
+                        "AvgLatencyMs":  null
+                    },
+                    {
+                        "Target":  "1.1.1.1",
+                        "Reachable":  false,
+                        "AvgLatencyMs":  null
+                    }
+                ],
+    "Events":  [
+                   {
+                       "Time":  "\/Date(1784197961423)\/",
+                       "Provider":  "Microsoft-Windows-UserModePowerService",
+                       "Id":  12,
+                       "Level":  "信息",
+                       "Message":  "进程 C:\\Windows\\System32\\DriverStore\\FileRepository\\dptf_cpu.inf_amd64_897ea327b3fe52f7\\esif_uf.exe (进程 ID: 4400)将策略方案从 {381b4222-f694-41f0-9685-ff5bb260df2e} 重置为 {381b4222-f694-41f0-9685-ff5bb260df2e}"
+                   },
+                   {
+                       "Time":  "\/Date(1784197961194)\/",
+                       "Provider":  "Microsoft-Windows-UserModePowerService",
+                       "Id":  12,
+                       "Level":  "信息",
+                       "Message":  "进程 C:\\Windows\\System32\\DriverStore\\FileRepository\\dptf_cpu.inf_amd64_897ea327b3fe52f7\\esif_uf.exe (进程 ID: 4400)将策略方案从 {381b4222-f694-41f0-9685-ff5bb260df2e} 重置为 {381b4222-f694-41f0-9685-ff5bb260df2e}"
+                   },
+                   {
+                       "Time":  "\/Date(1784197960425)\/",
+                       "Provider":  "VMnetuserif",
+                       "Id":  1,
+                       "Level":  "信息",
+                       "Message":  "() Starting up the User Interface Driver for VMware Virtual Networks."
+                   },
+                   {
+                       "Time":  "\/Date(1784197960407)\/",
+                       "Provider":  "VMnetBridge",
+                       "Id":  10,
+                       "Level":  "信息",
+                       "Message":  "() Starting up the Bridge Driver for VMware Virtual Networks."
+                   },
+                   {
+                       "Time":  "\/Date(1784197953759)\/",
+                       "Provider":  "Microsoft-Windows-Kernel-PnP",
+                       "Id":  219,
+                       "Level":  "警告",
+                       "Message":  "为设备 {DD8E82AE-334B-49A2-AEAE-AEB0FD5C40DD}\\DetectionVerification\\5\u00261a05921\u00260\u00260 加载驱动程序 \\Driver\\WudfRd 失败。"
+                   },
+                   {
+                       "Time":  "\/Date(1784197953342)\/",
+                       "Provider":  "Netwtw10",
+                       "Id":  7010,
+                       "Level":  "信息",
+                       "Message":  "7010 - driver enabled (miniport init)"
+                   },
+                   {
+                       "Time":  "\/Date(1784197953194)\/",
+                       "Provider":  "MEIx64",
+                       "Id":  2,
+                       "Level":  "信息",
+                       "Message":  "Intel(R) Management Engine Interface driver has started successfully."
+                   },
+                   {
+                       "Time":  "\/Date(1784197951830)\/",
+                       "Provider":  "Microsoft-Windows-Kernel-PnP",
+                       "Id":  219,
+                       "Level":  "警告",
+                       "Message":  "为设备 PCI\\VEN_8086\u0026DEV_1903\u0026SUBSYS_507817AA\u0026REV_0C\\3\u002611583659\u00265\u002620 加载驱动程序 \\Driver\\WudfRd 失败。"
+                   }
+               ],
+    "Assessment":  {
+                       "Score":  61,
+                       "Level":  "C / Attention",
+                       "Risk":  "HIGH",
+                       "Findings":  [
+                                        {
+                                            "Status":  "FAIL",
+                                            "Category":  "Inventory",
+                                            "Message":  "未检测到显卡控制器。",
+                                            "Penalty":  25,
+                                            "Recommendation":  "检查设备管理器、驱动安装和 BIOS/虚拟化透传配置。"
+                                        },
+                                        {
+                                            "Status":  "WARN",
+                                            "Category":  "Telemetry",
+                                            "Message":  "未获得 nvidia-smi 遥测，无法展示温度/功耗/显存细节。",
+                                            "Penalty":  8,
+                                            "Recommendation":  "如使用 NVIDIA GPU，请确认驱动和 nvidia-smi 可用；非 NVIDIA 可忽略。"
+                                        },
+                                        {
+                                            "Status":  "WARN",
+                                            "Category":  "Network",
+                                            "Message":  "网络探测失败：8.8.8.8, 1.1.1.1。",
+                                            "Penalty":  6,
+                                            "Recommendation":  "检查 DNS、代理、防火墙或外网访问策略。"
+                                        }
+                                    ]
+                   }
+}
